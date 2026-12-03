@@ -4,7 +4,7 @@
 
 一年里，有些瞬间只拍了一张照片。把它挂上枝头，给它挑一只金色相框，再写下当时没来得及说的话。等夜色落下来，点亮树顶的星星，就能沿着灯光重走这一年。
 
-[English](README_EN.md) · [看一段互动演示](screenshots/winter.mp4) · [隐私说明](PRIVACY.md)
+[在线体验](https://carina00may.github.io/hang-the-year-on-the-tree/) · [English](README_EN.md) · [看一段互动演示](screenshots/winter.mp4) · [隐私说明](PRIVACY.md)
 
 ## 在树前
 
@@ -30,7 +30,7 @@
 
 ## 本地体验与部署
 
-在线体验待正式发布。现在可在本地完整体验。安装 Node.js 22.12 或更新版本，在项目目录执行以下命令。macOS 可以双击「启动回忆树.command」。交付 ZIP 内含 dist，有 Python 3 即可用启动器预览；从源码检出时启动器会使用 npm。
+如需在自己的设备运行或修改作品，请安装 Node.js 22.12 或更新版本，在项目目录执行以下命令。macOS 可以双击「启动回忆树.command」。交付 ZIP 内含 dist，有 Python 3 即可用启动器预览；从源码检出时启动器会使用 npm。
 
 ```sh
 npm ci
@@ -44,7 +44,7 @@ npm run build
 npm run preview
 ```
 
-预览默认端口 4186。将完整 dist 目录的内容上传至 HTTPS 静态主机即可，支持子目录。GitHub Pages 发布时，在仓库 Settings → Pages 选择 GitHub Actions，然后在 Actions 中手动运行 **Publish the tree**。它会构建、填写分享图绝对地址并部署。其他主机可将 index.html 的 og:image 改为自己部署的封面地址。
+预览默认端口 4186。将完整 dist 目录的内容上传至 HTTPS 静态主机即可，支持子目录。本项目将静态文件发布到 gh-pages 分支，由 GitHub Pages 自动部署。其他主机可将 index.html 的 og:image 改成实际封面地址。[维护与部署](docs/RELEASE.md)
 
 ## 作品背后
 

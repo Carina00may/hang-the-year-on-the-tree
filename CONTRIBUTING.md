@@ -6,6 +6,6 @@
 2. 提交前运行 `npm run build` 和 `npm run preview`。用新浏览器配置从示例开始，验证受影响的交互与备份往返。
 3. 新素材请附来源、授权及必要署名。展示素材使用仓库中的示例。检查 `git diff --cached` 和 `git diff --cached --name-only`，确保改动里只有计划公开的文件。
 4. 更新依赖时同时提交锁文件，核对 THIRD_PARTY_NOTICES.md 及 public/licenses。修改数据结构时保留旧备份的导入能力。
-5. 维护者在确认发布后使用 Pages 工作流部署，把实际体验地址补入两份 README。下一次更新可再次运行该工作流。
+5. 更新上线版本时，将重新构建的静态文件提交到 gh-pages 分支，然后验证线上交互。[发布与部署](docs/RELEASE.md)
 
 请在贡献说明中确认你有权按项目许可提交所包含的代码或素材。

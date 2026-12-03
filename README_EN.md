@@ -4,7 +4,7 @@
 
 Choose a photograph you almost forgot you took. Give it a frame, hang it on a branch, and write down what was happening just outside the picture. When the room goes dark, touch the star. For a little while, the whole year lights up again.
 
-[中文](README.md) · [Watch the tree in motion](screenshots/winter.mp4) · [Privacy](PRIVACY.md)
+[Visit the tree](https://carina00may.github.io/hang-the-year-on-the-tree/) · [中文](README.md) · [Watch the tree in motion](screenshots/winter.mp4) · [Privacy](PRIVACY.md)
 
 ## A walk around the tree
 
@@ -30,7 +30,7 @@ The 2026 Christmas edition opens with four winter postcards already on the branc
 
 ## Run your own copy
 
-The public demo is pending release. The full experience runs locally with Node.js 22.12 or later. From the project directory, run the following commands. On macOS, double-click the .command launcher. The release ZIP includes a built copy that the launcher serves with Python 3. In a source checkout the launcher uses npm.
+To run the full experience locally, install Node.js 22.12 or later. From the project directory, run the following commands. On macOS, double-click the .command launcher. The release ZIP includes a built copy that the launcher serves with Python 3. In a source checkout the launcher uses npm.
 
 ```sh
 npm ci
@@ -44,7 +44,7 @@ npm run build
 npm run preview
 ```
 
-Preview listens on port 4186. Deploy the contents of dist to any HTTPS static host, including a subdirectory. For GitHub Pages, select GitHub Actions in Settings → Pages, then run **Publish the tree** from the Actions tab. The workflow builds the site and sets the absolute social preview image URL. On another host, set og:image in the built HTML to the final cover URL.
+Preview listens on port 4186. Deploy the contents of dist to any HTTPS static host, including a subdirectory. This site publishes built files from the gh-pages branch. GitHub Pages deploys each branch update. For another host, set og:image to the final cover URL. [Deployment guide](docs/RELEASE.md)
 
 ## Inside the room
 
